@@ -1,0 +1,32 @@
+{
+  "mint": "AtA3db7YATJrabK4ytgTsU3c5hZasUrQpf1JtyeFpump",
+  "tokenName": "BRUH",
+  "tokenSymbol": "BRUH",
+  "verdict": "MALICIOUS_BUNDLED",
+  "riskScore": 76,
+  "confidence": 0.8,
+  "creationSignature": "3hDpfaoYGFrxK1oAauAFT8w87ZULehu3kvHSu2GTXqska6X6ACcHYphZvVc7bsXMUTkeVvnBk7BkqqgEeKSyWD8a",
+  "creationSlot": 428232677,
+  "earlyBuyerCount": 8,
+  "coordinatedEntities": 1,
+  "insiderSupplyPct": 57.25,
+  "giniCoefficient": 0.6534,
+  "hhi": 0.404,
+  "jitoBundleDetected": false,
+  "sharedFunderDetected": true,
+  "softwareFingerprintMatches": 0,
+  "topHolderPct": null,
+  "top10HolderPct": null,
+  "dumpDetected": false,
+  "mintAuthorityActive": false,
+  "freezeAuthorityActive": false,
+  "outOfScope": false,
+  "reasoning": [
+    "Coordinated control: a single entity (igb6kvB6wNRmmVXe6gqL1648UjQigduhFGf4UeXdA8u) controls 2 early wallets holding 57.3% of the early float.",
+    "No Jito tip among mint buys; atomic run 25.",
+    "Coordinated insiders control 57.3% of the early float across 1 entity (holder HHI 0.404, Gini 0.6534)."
+  ],
+  "partial": false,
+  "errors": [],
+  "generatedAtSlot": 428240105
+}

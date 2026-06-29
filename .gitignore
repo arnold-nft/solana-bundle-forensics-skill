@@ -1,0 +1,11 @@
+# dependencies
+**/node_modules/
+# build / cache
+**/dist/
+**/*.tsbuildinfo
+# env / secrets (never commit your RPC key)
+.env
+.env.*
+# OS / editor
+.DS_Store
+Thumbs.db

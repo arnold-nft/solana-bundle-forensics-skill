@@ -1,0 +1,19 @@
+{
+  "_comment": "Batch demo input for inspect_mint.ts (run: npm run demo:file). The engine is scoped to FRESH launches under 48h, so the established tokens below return OUT_OF_SCOPE by design, which demonstrates the fast-fail guardrail. For live CLEAN / SUSPICIOUS / MALICIOUS verdicts run: npm run demo (finds and inspects fresh launches). For fixed, reproducible reference verdicts with no RPC, run: npm run case-studies (see examples/case_studies.json and examples/case_study_outputs/).",
+  "mints": [
+    {
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "label": "WIF (dogwifhat)",
+      "category": "established_token",
+      "expected": "OUT_OF_SCOPE",
+      "note": "Established token, well over 48h old. Demonstrates the fast-fail guardrail."
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "label": "BONK",
+      "category": "established_token",
+      "expected": "OUT_OF_SCOPE",
+      "note": "Established token. Out of scope for genesis forensics."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "mint": "4Pfz2mG1Pg1BL75pC6QyD1JFdjFRcbPqFEwU2uYDpump",
+  "tokenName": "Pip the Baby Squirrel",
+  "tokenSymbol": "PIP",
+  "verdict": "CLEAN_LAUNCH",
+  "riskScore": 10,
+  "confidence": 0.6,
+  "creationSignature": "2uqFdGb6Pj6tuQ2NgrLTTJKgSGYTEDWex8zEMxHPqqsMzoHyPqGiLMijBPfgbBVDhkBBuycfUShLfRvpbsYFC41a",
+  "creationSlot": 428240002,
+  "earlyBuyerCount": 1,
+  "coordinatedEntities": 0,
+  "insiderSupplyPct": 0,
+  "giniCoefficient": 0,
+  "hhi": 1,
+  "jitoBundleDetected": false,
+  "sharedFunderDetected": false,
+  "softwareFingerprintMatches": 0,
+  "topHolderPct": null,
+  "top10HolderPct": null,
+  "dumpDetected": false,
+  "mintAuthorityActive": false,
+  "freezeAuthorityActive": false,
+  "outOfScope": false,
+  "reasoning": [
+    "No Jito tip among mint buys; atomic run 18."
+  ],
+  "partial": false,
+  "errors": [],
+  "generatedAtSlot": 428240427
+}

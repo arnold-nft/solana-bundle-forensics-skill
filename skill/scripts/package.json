@@ -1,0 +1,53 @@
+{
+  "name": "solana-bundle-forensics",
+  "version": "1.0.0",
+  "description": "Forensic analysis of Solana token launches to detect bundled / sniped rug setups. Runnable entry point for the solana-bundle-forensics agent skill.",
+  "type": "module",
+  "main": "inspect_mint.ts",
+  "bin": {
+    "inspect-mint": "inspect_mint.ts"
+  },
+  "scripts": {
+    "inspect": "tsx inspect_mint.ts",
+    "find": "tsx find_fresh_mint.ts --rpc https://solana-rpc.publicnode.com",
+    "scan": "tsx find_fresh_mint.ts --rpc https://solana-rpc.publicnode.com --scan --max 20 --limit 400",
+    "demo": "tsx find_fresh_mint.ts --rpc https://solana-rpc.publicnode.com --inspect --max 3",
+    "demo:file": "tsx inspect_mint.ts --file examples/mints.json --pretty",
+    "case-studies": "tsx replay_case_studies.ts",
+    "mcp": "tsx mcp_server.ts",
+    "mcp:demo": "tsx mcp_demo.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test inspect_mint.test.ts"
+  },
+  "keywords": [
+    "solana",
+    "forensics",
+    "rug",
+    "bundle",
+    "sniper",
+    "pump.fun",
+    "agent-skill",
+    "mcp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.3",
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "peerDependencies": {
+    "solana-agent-kit": "^2.0.0",
+    "zod": "^3.23.0"
+  },
+  "peerDependenciesMeta": {
+    "solana-agent-kit": { "optional": true },
+    "zod": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

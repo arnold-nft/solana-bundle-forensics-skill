@@ -1,0 +1,25 @@
+{
+  "_comment": "Empirical suite: real mainnet launches analyzed live during development, with the full ForensicVerdict frozen into examples/case_study_outputs/ so they reproduce offline (npm run case-studies, no RPC). The engine targets fresh launches (under 48h), so these mints age out of scope over time; the frozen outputs are the reproducible record. NOTE: funder-based coordination is most reliable on an archival RPC. On a rate-limited free node a run may come back partial (the engine flags this with partial=true and lowered confidence rather than guessing). For a richer 3-way suite, re-freeze on an archival RPC: capture a fresh malicious, a suspicious, and a clean launch.",
+  "cases": [
+    {
+      "mint": "AtA3db7YATJrabK4ytgTsU3c5hZasUrQpf1JtyeFpump",
+      "label": "BRUH ($BRUH)",
+      "frozenOutput": "case_study_outputs/malicious_bruh.json",
+      "observedVerdict": "MALICIOUS_BUNDLED",
+      "observedRiskScore": 76,
+      "category": "bundled_rug",
+      "whyFlagged": "Of 8 real early buyers (the bonding curve is excluded), two wallets trace to one shared funder and together control 57% of the early float. A single entity dominating the majority of the launch float is confirmed coordinated control, which crosses the MALICIOUS band. This linkage is in-block (fee payer), so the verdict is deterministic.",
+      "demonstrates": "True-positive detection on a genuine multi-wallet bundle, measured against the real early float (not inflated by the curve)."
+    },
+    {
+      "mint": "4Pfz2mG1Pg1BL75pC6QyD1JFdjFRcbPqFEwU2uYDpump",
+      "label": "Pip the Baby Squirrel",
+      "frozenOutput": "case_study_outputs/clean_example.json",
+      "observedVerdict": "CLEAN_LAUNCH",
+      "observedRiskScore": 10,
+      "category": "clean_launch",
+      "whyFlagged": "Early buyers are independently funded with no shared funder, no shared fee payer, and no Jito bundle. Entity resolution finds zero coordinated entities, mint and freeze authorities are revoked, so it is not flagged.",
+      "demonstrates": "A clean launch clearing with a low score, the contrast case for the malicious example."
+    }
+  ]
+}
